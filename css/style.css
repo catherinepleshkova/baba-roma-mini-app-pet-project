@@ -878,3 +878,9 @@ body {
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
 }
+
+body.tg .phone {
+  max-width: 100%;
+  box-shadow: none;
+  border-radius: 0;
+}
